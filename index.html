@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Bharati Leatherworks Executive Dashboard</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+body{font-family:Arial;margin:20px;background:#f5f7fb;}
+h1{margin-bottom:5px;}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;}
+.card{background:white;padding:15px;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,.1);}
+.kpi{font-size:28px;font-weight:bold;}
+.chart{background:white;padding:10px;border-radius:12px;margin-top:15px;}
+table{width:100%;border-collapse:collapse;}
+th,td{padding:8px;border-bottom:1px solid #ddd;text-align:left;}
+</style>
+</head>
+<body>
+<h1>Bharati Leatherworks Decision Center</h1>
+<p>Executive Dashboard | Jul 2025 – Jun 2026</p>
+
+<div class="grid">
+<div class="card"><div>Total Revenue</div><div class="kpi">₹3.92 Cr</div></div>
+<div class="card"><div>Gross Margin</div><div class="kpi">₹2.26 Cr</div></div>
+<div class="card"><div>Units Sold</div><div class="kpi">40,708</div></div>
+<div class="card"><div>Margin %</div><div class="kpi">57.6%</div></div>
+</div>
+
+<div class="chart"><div id="rev"></div></div>
+<div class="chart"><div id="cat"></div></div>
+<div class="chart"><div id="channel"></div></div>
+<div class="chart"><div id="sku"></div></div>
+
+<div class="card">
+<h3>Executive Risk & Opportunity Feed</h3>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>flag_type</th>
+      <th>severity</th>
+      <th>product_name</th>
+      <th>est_annual_impact_inr</th>
+      <th>recommendation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>MARGIN_LEAK</td>
+      <td>HIGH</td>
+      <td>Classic Bifold Wallet - Tan</td>
+      <td>275031.0</td>
+      <td>Margin on Classic Bifold Wallet - Tan has compressed 14.8 points vs. the start of the year, likely from supplier cost increases not passed through. Review cost base and reprice or renegotiate supplier terms.</td>
+    </tr>
+    <tr>
+      <td>STOCKOUT_RISK</td>
+      <td>HIGH</td>
+      <td>Laptop Sleeve - Grey</td>
+      <td>195078.0</td>
+      <td>Laptop Sleeve - Grey demand is up 36% week-over-week but only 1.4 weeks of stock cover remain. Recommend expediting next production run now to avoid stockout on a trending product (~₹195,078/month at risk).</td>
+    </tr>
+    <tr>
+      <td>DEAD_STOCK</td>
+      <td>HIGH</td>
+      <td>Embossed Clutch - Maroon</td>
+      <td>137640.0</td>
+      <td>Embossed Clutch - Maroon demand collapsed 98% from its peak of 59.0 units/week to just 1.0/week now. 222 units (₹137,640 tied up) sitting idle at ~222 weeks of cover. Recommend clearance promo or discontinue next production run.</td>
+    </tr>
+    <tr>
+      <td>MARGIN_LEAK</td>
+      <td>HIGH</td>
+      <td>Embossed Clutch - Maroon</td>
+      <td>7876.0</td>
+      <td>Margin on Embossed Clutch - Maroon has compressed 12.3 points vs. the start of the year, likely from supplier cost increases not passed through. Review cost base and reprice or renegotiate supplier terms.</td>
+    </tr>
+    <tr>
+      <td>CHANNEL_DRAG</td>
+      <td>MEDIUM</td>
+      <td>Portfolio-wide (channel mix)</td>
+      <td>917791.0</td>
+      <td>B2B revenue share grew from 41% to 51% of total, pulling blended margin down 2.3 points (B2B carries lower margin than D2C). Recommend a D2C demand push or B2B price floor revision to protect blended margin.</td>
+    </tr>
+    <tr>
+      <td>STOCKOUT_RISK</td>
+      <td>MEDIUM</td>
+      <td>Everyday Tote - Black</td>
+      <td>734706.0</td>
+      <td>Everyday Tote - Black demand is up 40% week-over-week but only 1.7 weeks of stock cover remain. Recommend expediting next production run now to avoid stockout on a trending product (~₹734,706/month at risk).</td>
+    </tr>
+    <tr>
+      <td>MARGIN_LEAK</td>
+      <td>MEDIUM</td>
+      <td>Travel Duffel - Olive</td>
+      <td>263718.0</td>
+      <td>Margin on Travel Duffel - Olive has compressed 3.3 points vs. the start of the year, likely from supplier cost increases not passed through. Review cost base and reprice or renegotiate supplier terms.</td>
+    </tr>
+    <tr>
+      <td>STOCKOUT_RISK</td>
+      <td>MEDIUM</td>
+      <td>Casual Belt - Tan</td>
+      <td>135606.0</td>
+      <td>Casual Belt - Tan demand is up 126% week-over-week but only 1.5 weeks of stock cover remain. Recommend expediting next production run now to avoid stockout on a trending product (~₹135,606/month at risk).</td>
+    </tr>
+    <tr>
+      <td>STOCKOUT_RISK</td>
+      <td>MEDIUM</td>
+      <td>Keychain - Brown</td>
+      <td>88644.0</td>
+      <td>Keychain - Brown demand is up 39% week-over-week but only 2.6 weeks of stock cover remain. Recommend expediting next production run now to avoid stockout on a trending product (~₹88,644/month at risk).</td>
+    </tr>
+    <tr>
+      <td>MARGIN_LEAK</td>
+      <td>MEDIUM</td>
+      <td>Laptop Sleeve - Grey</td>
+      <td>51846.0</td>
+      <td>Margin on Laptop Sleeve - Grey has compressed 3.0 points vs. the start of the year, likely from supplier cost increases not passed through. Review cost base and reprice or renegotiate supplier terms.</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<script>
+var monthly=[{"month":"2025-07-01","revenue":3139904.2400000002,"cogs":1286860.0,"gross_margin":1853044.24,"units_sold":3010,"margin_pct":59.02},{"month":"2025-08-01","revenue":3258231.8999999999,"cogs":1343660.0,"gross_margin":1914571.8999999999,"units_sold":3246,"margin_pct":58.76},{"month":"2025-09-01","revenue":3463834.46,"cogs":1425650.0,"gross_margin":2038184.46,"units_sold":3472,"margin_pct":58.84},{"month":"2025-10-01","revenue":4518027.1100000003,"cogs":1911779.2,"gross_margin":2606247.9100000001,"units_sold":4748,"margin_pct":57.69},{"month":"2025-11-01","revenue":4117457.1299999999,"cogs":1736106.0,"gross_margin":2381351.1299999999,"units_sold":4203,"margin_pct":57.84},{"month":"2025-12-01","revenue":3665605.46,"cogs":1551092.8,"gross_margin":2114512.6600000001,"units_sold":3867,"margin_pct":57.69},{"month":"2026-01-01","revenue":2561585.3399999999,"cogs":1085440.8,"gross_margin":1476144.54,"units_sold":2654,"margin_pct":57.63},{"month":"2026-02-01","revenue":2439988.6600000001,"cogs":1050674.8,"gross_margin":1389313.8600000001,"units_sold":2567,"margin_pct":56.94},{"month":"2026-03-01","revenue":2994409.71,"cogs":1288839.6000000001,"gross_margin":1705570.1100000001,"units_sold":3125,"margin_pct":56.96},{"month":"2026-04-01","revenue":3040680.52,"cogs":1314428.0,"gross_margin":1726252.52,"units_sold":3316,"margin_pct":56.77},{"month":"2026-05-01","revenue":3399414.5800000001,"cogs":1472222.8,"gross_margin":1927191.78,"units_sold":3639,"margin_pct":56.69},{"month":"2026-06-01","revenue":2630373.7999999998,"cogs":1156186.8,"gross_margin":1474187.0,"units_sold":2861,"margin_pct":56.04}];
+Plotly.newPlot('rev',[
+{x:monthly.map(r=>r.month),y:monthly.map(r=>r.revenue),type:'scatter',name:'Revenue'},
+{x:monthly.map(r=>r.month),y:monthly.map(r=>r.gross_margin),type:'scatter',name:'Margin'}
+],{title:'Revenue & Margin Trend'});
+
+var cat=[{"category":"Accessories","revenue":4148479.6899999999},{"category":"Bags","revenue":22539804.4800000004},{"category":"Belts","revenue":2615806.46},{"category":"Wallets","revenue":9925422.2799999993}];
+Plotly.newPlot('cat',[{labels:cat.map(r=>r.category),values:cat.map(r=>r.revenue),type:'pie'}],
+{title:'Revenue by Category'});
+
+var ch=[{"channel":"B2B","revenue":18284119.1000000015},{"channel":"D2C","revenue":20945393.8099999987}];
+Plotly.newPlot('channel',[{x:ch.map(r=>r.channel),y:ch.map(r=>r.revenue),type:'bar'}],
+{title:'Revenue by Channel'});
+
+var sku=[{"product_name":"Travel Duffel - Olive","total_revenue":7373467.9699999997},{"product_name":"Messenger Bag - Brown","total_revenue":5314471.3899999997},{"product_name":"Everyday Tote - Black","total_revenue":4381197.5499999998},{"product_name":"Long Wallet - Black","total_revenue":2705936.6600000001},{"product_name":"Everyday Tote - Tan","total_revenue":2691260.9100000001},{"product_name":"Zip Around Wallet - Tan","total_revenue":2495632.02},{"product_name":"Classic Bifold Wallet - Black","total_revenue":2184299.5699999998},{"product_name":"Laptop Sleeve - Grey","total_revenue":1759209.6799999999},{"product_name":"Classic Bifold Wallet - Tan","total_revenue":1506832.3700000001},{"product_name":"Watch Strap - Black","total_revenue":1441825.3200000001}];
+Plotly.newPlot('sku',[{x:sku.map(r=>r.total_revenue),y:sku.map(r=>r.product_name),orientation:'h',type:'bar'}],
+{title:'Top Revenue Products'});
+</script>
+</body>
+</html>

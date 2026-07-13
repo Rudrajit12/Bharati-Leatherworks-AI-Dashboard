@@ -1,0 +1,19 @@
+sku_id,product_name,category,base_cost,base_price,b2b_weight
+WAL-001,Classic Bifold Wallet - Tan,Wallets,320,899,0.55
+WAL-002,Classic Bifold Wallet - Black,Wallets,320,899,0.55
+WAL-003,Slim Cardholder - Brown,Wallets,180,549,0.45
+WAL-004,Zip Around Wallet - Tan,Wallets,410,1199,0.5
+BAG-001,Everyday Tote - Black,Bags,850,2499,0.4
+BAG-002,Everyday Tote - Tan,Bags,850,2499,0.4
+BAG-003,Embossed Clutch - Maroon,Bags,620,1899,0.35
+BAG-004,Messenger Bag - Brown,Bags,1100,3299,0.6
+BAG-005,Laptop Sleeve - Grey,Bags,540,1599,0.5
+BLT-001,Reversible Belt - Black/Brown,Belts,260,799,0.65
+BLT-002,Formal Belt - Black,Belts,210,649,0.65
+BLT-003,Casual Belt - Tan,Belts,230,699,0.55
+ACC-001,Keychain - Brown,Accessories,60,249,0.7
+ACC-002,Passport Cover - Tan,Accessories,140,449,0.4
+ACC-003,Watch Strap - Black,Accessories,190,599,0.45
+ACC-004,Card Sleeve - Maroon,Accessories,90,299,0.4
+BAG-006,Travel Duffel - Olive,Bags,1450,4299,0.55
+WAL-005,Long Wallet - Black,Wallets,380,1099,0.5

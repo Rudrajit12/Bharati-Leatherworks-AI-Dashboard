@@ -1,0 +1,19 @@
+sku_id,product_name,category,total_revenue,total_units,total_margin,margin_pct,closing_stock
+ACC-001,Keychain - Brown,Accessories,584932.1,3215,392032.1,67.02,234
+ACC-002,Passport Cover - Tan,Accessories,1423016.41,3803,890596.41,62.59,467
+ACC-003,Watch Strap - Black,Accessories,1441825.32,2972,877145.32,60.84,222
+ACC-004,Card Sleeve - Maroon,Accessories,698705.86,2815,445355.86,63.74,371
+BAG-001,Everyday Tote - Black,Bags,4381197.55,2107,2590247.55,59.12,122
+BAG-002,Everyday Tote - Tan,Bags,2691260.91,1302,1584560.91,58.88,123
+BAG-003,Embossed Clutch - Maroon,Bags,1020196.98,628,630836.98,61.83,222
+BAG-004,Messenger Bag - Brown,Bags,5314471.39,2102,3002271.39,56.49,168
+BAG-005,Laptop Sleeve - Grey,Bags,1759209.68,1382,1012929.68,57.58,44
+BAG-006,Travel Duffel - Olive,Bags,7373467.97,2182,4209567.97,57.09,276
+BLT-001,Reversible Belt - Black/Brown,Belts,880309.75,1479,495769.75,56.32,152
+BLT-002,Formal Belt - Black,Belts,977490.36,2017,553920.36,56.67,201
+BLT-003,Casual Belt - Tan,Belts,758006.35,1391,438076.35000000003,57.79,73
+WAL-001,Classic Bifold Wallet - Tan,Wallets,1506832.37,2158,732691.5700000001,48.62,307
+WAL-002,Classic Bifold Wallet - Black,Wallets,2184299.57,3123,1184939.57,54.25,375
+WAL-003,Slim Cardholder - Brown,Wallets,1032721.66,2312,616561.66,59.7,200
+WAL-004,Zip Around Wallet - Tan,Wallets,2495632.02,2630,1417332.02,56.79,233
+WAL-005,Long Wallet - Black,Wallets,2705936.66,3090,1531736.6600000001,56.61,342
